@@ -1,0 +1,37 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+*.rlib
+*.rmeta
+*.so
+*.dylib
+*.dll
+
+# IDE & editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS-specific
+.AppleDouble
+.LSOverride
+ehthumbs.db
+
+# Profiling
+perf.data
+perf.data.old
+flamegraph.svg
